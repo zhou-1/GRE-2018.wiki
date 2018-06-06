@@ -1,2 +1,2 @@
-# Quantitive with image   
-![](GRE-2018/Quantitive/images/1.JPG)
+# Quantitive with image     
+1. ![](GRE-2018/Quantitive/images/1.JPG)   
